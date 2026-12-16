@@ -1,6 +1,6 @@
 {
   "name": "Quick AI Playground",
-  "image": "https://microsoft.com",
+  "image": "microsoft.com",
   "customizations": {
     "vscode": {
       "extensions": [
