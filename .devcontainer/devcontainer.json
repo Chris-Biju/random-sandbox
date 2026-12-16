@@ -1,6 +1,6 @@
 {
   "name": "Quick AI Playground",
-  "image": "microsoft.com",
+  "image": "node:20-bookworm",
   "customizations": {
     "vscode": {
       "extensions": [
